@@ -1,0 +1,177 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Old+Persian&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Noto Sans Old Persian";
+  font-style: normal;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #cfb197;
+}
+
+#form_container {
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  height: 100%;
+  background-color: #f5f5f5;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+#form_header,
+#form_header_dados_pessoais,
+#form_header_residencia,
+#form_header_grau_de_instrucao {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 {
+  color: #333;
+  font-size: 2rem;
+  font-weight: 600;
+  position: relative;
+}
+
+h1::after {
+  content: "";
+  position: absolute;
+  background-color: #333;
+  width: 100px;
+  height: 5px;
+  border-radius: 30px;
+  left: 0;
+  bottom: 0;
+}
+
+#submit_button {
+  background-color: white;
+  color: #fcc200;
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  gap: 10px;
+  height: fit-content;
+}
+
+#submit_button:hover {
+  background-color: #fcc200;
+  color: white;
+  transition: 0.3s;
+}
+
+#form {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  height: 100%;
+}
+
+.form_label {
+  color: #333;
+  font-size: 12px;
+  font-weight: 500;
+  margin-bottom: 5px;
+  display: block;
+}
+
+#input_container_dados_pessoais,
+#input_container_residencia,
+#input_container_grau_de_instrucao,
+#input_container_escolaridade {
+  display: grid;
+  gap: 24px;
+}
+
+.input_field {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+
+.input_field i {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  color: black;
+}
+
+.input_box .input_field:focus-within {
+  outline: 2px solid #fcc200;
+}
+
+.input_box.valid .input_field {
+  border: 2px solid rgb(32, 1, 60);
+}
+
+.input_box.invalid .input_field {
+  border: 2px solid rgb(193, 159, 223);
+}
+
+.form_control {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+}
+
+.form_control:focus {
+  outline: none;
+}
+
+#input_container_escolaridade {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+#input_container_grau_de_instrucao {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.input_field.flex-column {
+  padding: 10px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.radio_option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.radio_option label {
+    flex: 1;
+  }
+
+.radio_option input[type="radio"] {
+  accent-color: #fcc200;
+}
+.erro {
+  color: red;
+  font-size: 14px;
+  display: none;
+}
